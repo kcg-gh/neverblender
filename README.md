@@ -15,6 +15,12 @@ The target builds are Blender **5.3.0**, **4.5.17 LTS** and **4.0.0**, tested on
 
 Use a separate Blender profile to evaluate this package alongside an existing NeverBlender installation. Both use the `neverblender` module name.
 
+## Download
+
+[Download NeverBlender v5.0.0-rc.1](../../releases/tag/v5.0.0-rc.1)
+
+This is a public release candidate for testing and community feedback.
+
 ## Asset workflows
 
 - Import, edit and export ASCII MDL geometry, materials and animations, including skinned meshes and armature tooling.
