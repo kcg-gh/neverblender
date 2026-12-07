@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.blend1
+/.local/
+/.venv/
+/dist/
+/reports/
+/release/
+/.env
+/.env.*
